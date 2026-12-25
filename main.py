@@ -5,7 +5,9 @@ every one of the eight brief notes is labelled with neat grams that sum to a
 100.0 g batch, and the steps are one-pass beginner steps - weigh in order
 with taring, dissolve ambroxan without ever heating alcohol, cure 4 weeks,
 patch-test for 24 hours. No diluted 10%-in-DPG ingredients to confuse the
-proportions, no off-brief bergamot or Iso E Super padding.
+proportions, no off-brief bergamot or Iso E Super padding, and a scent
+architecture line (cardamom sparkle, sandalwood lead, iris-violet middle,
+leather-papyrus-cedar base) so the proportions read as the notes.
 
 Writes the judged text to $MAKEFUN_OUTPUT_DIR/entry.txt, default /output.
 """
