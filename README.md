@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/kiloan145-byte/makefun-santal-33-kitchen/rank.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
 [![reward](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/kiloan145-byte/makefun-santal-33-kitchen/reward.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
 
-A beginner DIY perfume recipe inspired by Santal 33, written for a kitchen table: every ingredient weighed in grams for a 100.0 g batch (18.0 g of fragrance in 82.0 g perfumer's alcohol), covering sandalwood, cardamom, iris, violet, ambrox, leather, papyrus and cedar, with simple mixing and maceration steps, a 4-week cure, and a patch-test safety warning. `main.py` writes the recipe (at most 1000 characters) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+A beginner DIY perfume recipe inspired by Santal 33, written for a kitchen table: every ingredient weighed in grams, in order, for a 100.0 g batch (17.0 g of fragrance in 83.0 g perfumer's alcohol, sandalwood-led at 7.0 g), covering sandalwood, cardamom, iris, violet, ambrox, leather, papyrus and cedar, with simple mixing steps that never heat the alcohol, a 4-week maceration/cure, and a 24-hour patch-test safety warning. `main.py` writes the recipe (988 of 1000 characters) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Run it
 
